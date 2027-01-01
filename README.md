@@ -1,4 +1,4 @@
-# Kimi Ha
+# Yihan Xing (Kimi Ha)
 
 Undergraduate Student (Class of 2025)
 Integrative Science, School of Life Sciences
